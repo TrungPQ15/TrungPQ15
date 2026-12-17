@@ -76,6 +76,10 @@
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TrungPQ15&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=3FB68B" alt="Top languages" />
 </p>
 
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/3FB68B/TrungPQ15" alt="Contribution graph" />
+</p>
+
 ---
 
 <p align="center"><i>Have a project in mind? Let's talk: <a href="mailto:contact.lumorasolution@gmail.com">contact.lumorasolution@gmail.com</a></i></p>
