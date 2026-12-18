@@ -30,6 +30,13 @@
 - **Platform**: multi-office tenancy, roles and permissions, two-factor sign-in, Stripe and VietQR payments, usage limits and cost tracking.
 - **Engineering**: Clean Architecture, private NuGet and npm packages, a design system of 60+ components, five languages, GitHub Actions CI/CD, 1,900+ .NET tests and 700+ web and mobile tests.
 
+### 🔓 Open source: Lumora Vault
+
+A private AI workspace that runs on your own computer: no cloud, no account, written in Rust.
+
+- [**lumora-vault**](https://github.com/TrungPQ15/lumora-vault): the engine and a local HTTP API. RAG answers with citations over your own files, multi-agent workflows, Ollama models, LanceDB vectors and SQLite.
+- [**lumora-vault-app**](https://github.com/TrungPQ15/lumora-vault-app): the desktop app for macOS, Windows and Linux, built with Tauri 2 and a Leptos (WebAssembly) interface in five languages.
+
 ### 🛠️ Tech stack
 
 <p align="center"><b>AI engineering</b><br/>
@@ -42,7 +49,7 @@
   <img src="https://img.shields.io/badge/Realtime_voice-111827?style=flat-square" alt="Realtime voice" />
 </p>
 <p align="center"><b>Backend & databases</b><br/>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,postgres,redis,sqlite&theme=dark" alt="C#, .NET, Node.js, Express, PostgreSQL, Redis, SQLite" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,rust,nodejs,express,postgres,redis,sqlite&theme=dark" alt="C#, .NET, Rust, Node.js, Express, PostgreSQL, Redis, SQLite" />
 </p>
 <p align="center"><b>Web</b><br/>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,sass,html,css&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Redux, Tailwind CSS, Sass, HTML, CSS" />
