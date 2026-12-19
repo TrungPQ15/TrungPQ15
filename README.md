@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Phạm Quốc Trung 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3FB68B&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+LLM+applications+and+agents;Senior+Fullstack+Engineer+%C2%B7+.NET+%C2%B7+React+%C2%B7+React+Native;Building+Lumora%2C+an+AI+agent+platform+for+businesses" alt="AI Engineer · Senior Fullstack Engineer · .NET · React · React Native · Azure" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3FB68B&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+LLM+applications+and+agents;Senior+Fullstack+Engineer+%C2%B7+.NET+%C2%B7+React+%C2%B7+React+Native;Building+Lumora%2C+an+AI+agent+platform+for+businesses;Open+source%3A+Lumora+Vault%2C+local-first+AI+in+Rust" alt="AI Engineer · Senior Fullstack Engineer · .NET · React · React Native · Azure" />
 </p>
 
 <p align="center">
@@ -34,6 +34,19 @@
 
 A private AI workspace that runs on your own computer: no cloud, no account, written in Rust.
 
+<p align="center">
+  <a href="https://github.com/TrungPQ15/lumora-vault-app/releases/latest"><img src="https://img.shields.io/github/v/release/TrungPQ15/lumora-vault-app?style=flat-square&label=download&color=3FB68B" alt="Latest release" /></a>
+  <img src="https://img.shields.io/badge/Rust-2024-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust 2024" />
+  <img src="https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2" />
+  <img src="https://img.shields.io/badge/Leptos-0.8-EF3939?style=flat-square" alt="Leptos 0.8" />
+  <img src="https://img.shields.io/badge/Ollama-local_models-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/github/license/TrungPQ15/lumora-vault-app?style=flat-square" alt="MIT license" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/TrungPQ15/lumora-vault-app"><img width="85%" src="https://raw.githubusercontent.com/TrungPQ15/lumora-vault-app/main/docs/screenshots/ask-light.png" alt="Lumora Vault answering a question about a product handbook, with the cited source opened" /></a>
+</p>
+
 - [**lumora-vault**](https://github.com/TrungPQ15/lumora-vault): the engine and a local HTTP API. RAG answers with citations over your own files, multi-agent workflows, Ollama models, LanceDB vectors and SQLite.
 - [**lumora-vault-app**](https://github.com/TrungPQ15/lumora-vault-app): the desktop app for macOS, Windows and Linux, built with Tauri 2 and a Leptos (WebAssembly) interface in five languages.
 
@@ -47,6 +60,7 @@ A private AI workspace that runs on your own computer: no cloud, no account, wri
   <img src="https://img.shields.io/badge/Multi--agent-111827?style=flat-square" alt="Multi-agent orchestration" />
   <img src="https://img.shields.io/badge/LLM_evaluation-111827?style=flat-square" alt="LLM evaluation" />
   <img src="https://img.shields.io/badge/Realtime_voice-111827?style=flat-square" alt="Realtime voice" />
+  <img src="https://img.shields.io/badge/Local_LLMs-Ollama-111827?style=flat-square&logo=ollama&logoColor=white" alt="Local LLMs with Ollama" />
 </p>
 <p align="center"><b>Backend & databases</b><br/>
   <img src="https://skillicons.dev/icons?i=cs,dotnet,rust,nodejs,express,postgres,redis,sqlite&theme=dark" alt="C#, .NET, Rust, Node.js, Express, PostgreSQL, Redis, SQLite" />
