@@ -30,22 +30,9 @@
 - **Platform**: multi-office tenancy, roles and permissions, two-factor sign-in, Stripe and VietQR payments, usage limits and cost tracking.
 - **Engineering**: Clean Architecture, private NuGet and npm packages, a design system of 60+ components, five languages, GitHub Actions CI/CD, 1,900+ .NET tests and 700+ web and mobile tests.
 
-### 🔓 Open source: Lumora Vault
+### 🔓 Open source
 
-A private AI workspace that runs on your own computer: no cloud, no account, written in Rust.
-
-<p align="center">
-  <a href="https://github.com/TrungPQ15/lumora-vault-app/releases/latest"><img src="https://img.shields.io/github/v/release/TrungPQ15/lumora-vault-app?style=flat-square&label=download&color=3FB68B" alt="Latest release" /></a>
-  <img src="https://img.shields.io/badge/Rust-2024-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust 2024" />
-  <img src="https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2" />
-  <img src="https://img.shields.io/badge/Leptos-0.8-EF3939?style=flat-square" alt="Leptos 0.8" />
-  <img src="https://img.shields.io/badge/Ollama-local_models-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/github/license/TrungPQ15/lumora-vault-app?style=flat-square" alt="MIT license" />
-</p>
-
-
-- [**lumora-vault**](https://github.com/TrungPQ15/lumora-vault): the engine and a local HTTP API. RAG answers with citations over your own files, multi-agent workflows, Ollama models, LanceDB vectors and SQLite.
-- [**lumora-vault-app**](https://github.com/TrungPQ15/lumora-vault-app): the desktop app for macOS, Windows and Linux, built with Tauri 2 and a Leptos (WebAssembly) interface in five languages.
+- **Lumora Vault**: a private AI assistant that runs on your own computer. Ask questions about your documents and get answers that cite their sources, or let a team of AI agents draft from them. No cloud, no account, and your files never leave the machine. [Engine](https://github.com/TrungPQ15/lumora-vault) · [Desktop app](https://github.com/TrungPQ15/lumora-vault-app)
 
 ### 🛠️ Tech stack
 
