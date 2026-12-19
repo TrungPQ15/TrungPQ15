@@ -43,9 +43,6 @@ A private AI workspace that runs on your own computer: no cloud, no account, wri
   <img src="https://img.shields.io/github/license/TrungPQ15/lumora-vault-app?style=flat-square" alt="MIT license" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/TrungPQ15/lumora-vault-app"><img width="85%" src="https://raw.githubusercontent.com/TrungPQ15/lumora-vault-app/main/docs/screenshots/ask-light.png" alt="Lumora Vault answering a question about a product handbook, with the cited source opened" /></a>
-</p>
 
 - [**lumora-vault**](https://github.com/TrungPQ15/lumora-vault): the engine and a local HTTP API. RAG answers with citations over your own files, multi-agent workflows, Ollama models, LanceDB vectors and SQLite.
 - [**lumora-vault-app**](https://github.com/TrungPQ15/lumora-vault-app): the desktop app for macOS, Windows and Linux, built with Tauri 2 and a Leptos (WebAssembly) interface in five languages.
