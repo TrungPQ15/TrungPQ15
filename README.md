@@ -1,14 +1,11 @@
-<h1 align="center">Hi, I'm Phạm Quốc Trung 👋</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3FB68B&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+LLM+applications+and+agents;Senior+Fullstack+Engineer+%C2%B7+.NET+%C2%B7+React+%C2%B7+React+Native;Building+Lumora%2C+an+AI+agent+platform+for+businesses;Open+source%3A+Lumora+Vault%2C+local-first+AI+in+Rust" alt="AI Engineer · Senior Fullstack Engineer · .NET · React · React Native · Azure" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/hero-dark.png"><img src="profile/hero-light.png" width="100%" alt="Phạm Quốc Trung. AI Engineer and Senior Fullstack Engineer. I build AI agents for businesses, and private desktop apps that keep your documents on your own computer."></picture>
 </p>
 
-<p align="center">
+<p>
   <a href="https://linkedin.com/in/pqtrung95"><img src="https://img.shields.io/badge/LinkedIn-pqtrung95-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://app-lumora-landing-prod-aqagdubqbuhdapc9.eastasia-01.azurewebsites.net/en"><img src="https://img.shields.io/badge/Lumora_Solution-website-3FB68B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Lumora Solution website" /></a>
   <a href="mailto:contact.lumorasolution@gmail.com"><img src="https://img.shields.io/badge/Email-contact-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=TrungPQ15&style=for-the-badge&color=3FB68B&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
@@ -32,8 +29,13 @@
 
 ### 🔓 Open source
 
-- **Lumora Vault**: a private AI assistant that runs on your own computer. Ask questions about your documents and get answers that cite their sources, or let a team of AI agents draft from them. No cloud, no account, and your files never leave the machine. [Engine](https://github.com/TrungPQ15/lumora-vault) · [Desktop app](https://github.com/TrungPQ15/lumora-vault-app)
-- **Lumora Convert**: a desktop app that turns many files into one format, fully offline. Pick Word, Excel, PowerPoint, PDF, Markdown and image files together and convert them in one go, or merge them all into a single PDF. Made for private documents: nothing is uploaded. [Desktop app](https://github.com/TrungPQ15/lumora-convert)
+<p>
+  <a href="https://github.com/TrungPQ15/lumora-vault-app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/vault-dark.png"><img src="profile/vault-light.png" width="49%" alt="Lumora Vault: ask your documents, get answers with sources."></picture></a>
+  <a href="https://github.com/TrungPQ15/lumora-convert"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/convert-dark.png"><img src="profile/convert-light.png" width="49%" alt="Lumora Convert: many files in, one format out. Fully offline."></picture></a>
+</p>
+
+- **Lumora Vault** runs AI on your own computer: ask about your documents, or let a team of AI agents draft from them. No cloud, no account. [Desktop app](https://github.com/TrungPQ15/lumora-vault-app) · [Engine](https://github.com/TrungPQ15/lumora-vault)
+- **Lumora Convert** turns Word, Excel, PowerPoint, PDF, Markdown and image files into one format, or merges them into a single PDF. Nothing is uploaded. [Desktop app](https://github.com/TrungPQ15/lumora-convert)
 
 ### 🛠️ Tech stack
 
