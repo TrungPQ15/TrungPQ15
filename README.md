@@ -33,7 +33,7 @@
 ### 🔓 Open source
 
 - **Lumora Vault**: a private AI assistant that runs on your own computer. Ask questions about your documents and get answers that cite their sources, or let a team of AI agents draft from them. No cloud, no account, and your files never leave the machine. [Engine](https://github.com/TrungPQ15/lumora-vault) · [Desktop app](https://github.com/TrungPQ15/lumora-vault-app)
-- **Lumora Convert**: a desktop app that turns many files into one format, fully offline. Pick Word, Excel, PowerPoint, PDF, Markdown and image files together and convert them in one go, or merge them all into a single PDF. Made for private documents: nothing is uploaded. In testing now, first release coming soon. [Desktop app](https://github.com/TrungPQ15/lumora-convert)
+- **Lumora Convert**: a desktop app that turns many files into one format, fully offline. Pick Word, Excel, PowerPoint, PDF, Markdown and image files together and convert them in one go, or merge them all into a single PDF. Made for private documents: nothing is uploaded. [Desktop app](https://github.com/TrungPQ15/lumora-convert)
 
 ### 🛠️ Tech stack
 
