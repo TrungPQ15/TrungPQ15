@@ -73,12 +73,7 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="profile/stats.svg" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=TrungPQ15&hide_border=true&theme=tokyonight&ring=3FB68B&fire=3FB68B&currStreakLabel=3FB68B" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img height="160" src="profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
