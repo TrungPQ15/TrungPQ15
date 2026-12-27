@@ -1,11 +1,14 @@
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/hero-dark.png"><img src="profile/hero-light.png" width="100%" alt="Phạm Quốc Trung. AI Engineer and Senior Fullstack Engineer. I build AI agents for businesses, and private desktop apps that keep your documents on your own computer."></picture>
+<h1 align="center">Hi, I'm Phạm Quốc Trung 👋</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3FB68B&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+LLM+applications+and+agents;Senior+Fullstack+Engineer+%C2%B7+.NET+%C2%B7+React+%C2%B7+React+Native;Building+Lumora%2C+an+AI+agent+platform+for+businesses;Open+source%3A+Lumora+Vault%2C+local-first+AI+in+Rust" alt="AI Engineer · Senior Fullstack Engineer · .NET · React · React Native · Azure" />
 </p>
 
-<p>
+<p align="center">
   <a href="https://linkedin.com/in/pqtrung95"><img src="https://img.shields.io/badge/LinkedIn-pqtrung95-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://app-lumora-landing-prod-aqagdubqbuhdapc9.eastasia-01.azurewebsites.net/en"><img src="https://img.shields.io/badge/Lumora_Solution-website-3FB68B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Lumora Solution website" /></a>
   <a href="mailto:contact.lumorasolution@gmail.com"><img src="https://img.shields.io/badge/Email-contact-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=TrungPQ15&style=for-the-badge&color=3FB68B&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
