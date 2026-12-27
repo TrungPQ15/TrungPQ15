@@ -73,12 +73,7 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TrungPQ15&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&title_color=3FB68B&icon_color=3FB68B" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=TrungPQ15&hide_border=true&theme=tokyonight&ring=3FB68B&fire=3FB68B&currStreakLabel=3FB68B" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TrungPQ15&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=3FB68B" alt="Top languages" />
 </p>
 
 <p align="center">
