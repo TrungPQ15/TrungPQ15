@@ -77,6 +77,10 @@
 </p>
 
 <p align="center">
+  <img height="160" src="profile/top-langs.svg" alt="Most used languages" />
+</p>
+
+<p align="center">
   <img width="100%" src="https://ghchart.rshah.org/3FB68B/TrungPQ15" alt="Contribution graph" />
 </p>
 
