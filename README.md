@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/pqtrung95"><img src="https://img.shields.io/badge/LinkedIn-pqtrung95-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://lumorasolution.app/en"><img src="https://img.shields.io/badge/Lumora_Solution-website-3FB68B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Lumora Solution website" /></a>
-  <a href="mailto:contact.lumorasolution@gmail.com"><img src="https://img.shields.io/badge/Email-contact-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:contact@lumorasolution.app"><img src="https://img.shields.io/badge/Email-contact-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=TrungPQ15&style=for-the-badge&color=3FB68B&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
@@ -92,4 +92,4 @@
 
 ---
 
-<p align="center"><i>Have a project in mind? Let's talk: <a href="mailto:contact.lumorasolution@gmail.com">contact.lumorasolution@gmail.com</a></i></p>
+<p align="center"><i>Have a project in mind? Let's talk: <a href="mailto:contact@lumorasolution.app">contact@lumorasolution.app</a></i></p>
